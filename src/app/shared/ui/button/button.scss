@@ -1,0 +1,57 @@
+:host {
+  display: inline-flex;
+}
+
+.app-button {
+  gap: var(--sc-space-2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+  &:not(:disabled):hover {
+    transform: translateY(-1px);
+  }
+
+  &:not(:disabled):active {
+    transform: translateY(0);
+  }
+}
+
+.app-button--size-sm {
+  height: 2rem;
+  font-size: var(--sc-font-size-body-sm);
+}
+
+.app-button--size-lg {
+  height: 3rem;
+  font-size: var(--sc-font-size-body-lg);
+}
+
+// Material's button color is driven entirely by CSS custom properties in
+// M3 (the `color` input is a no-op under M3 themes) — see
+// https://material.angular.dev/components/button/styling. `primary` needs
+// an override too because the tonal variant defaults to the *secondary*
+// container, not primary.
+.app-button--color-primary {
+  --mat-button-tonal-container-color: var(--mat-sys-primary-container);
+  --mat-button-tonal-label-text-color: var(--mat-sys-on-primary-container);
+}
+
+.app-button--color-tertiary {
+  --mat-button-filled-container-color: var(--mat-sys-tertiary);
+  --mat-button-filled-label-text-color: var(--mat-sys-on-tertiary);
+  --mat-button-outlined-label-text-color: var(--mat-sys-tertiary);
+  --mat-button-text-label-text-color: var(--mat-sys-tertiary);
+  --mat-button-tonal-container-color: var(--mat-sys-tertiary-container);
+  --mat-button-tonal-label-text-color: var(--mat-sys-on-tertiary-container);
+  --mat-icon-button-icon-color: var(--mat-sys-tertiary);
+}
+
+.app-button--color-warn {
+  --mat-button-filled-container-color: var(--mat-sys-error);
+  --mat-button-filled-label-text-color: var(--mat-sys-on-error);
+  --mat-button-outlined-label-text-color: var(--mat-sys-error);
+  --mat-button-outlined-outline-color: var(--mat-sys-error);
+  --mat-button-text-label-text-color: var(--mat-sys-error);
+  --mat-button-tonal-container-color: var(--mat-sys-error-container);
+  --mat-button-tonal-label-text-color: var(--mat-sys-on-error-container);
+  --mat-icon-button-icon-color: var(--mat-sys-error);
+}

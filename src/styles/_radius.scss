@@ -1,0 +1,9 @@
+// Border-radius scale. `full` is for pills/avatars/circular controls.
+:root {
+  --sc-radius-xs: 0.25rem; // 4px
+  --sc-radius-sm: 0.5rem; // 8px
+  --sc-radius-md: 0.75rem; // 12px
+  --sc-radius-lg: 1rem; // 16px
+  --sc-radius-xl: 1.5rem; // 24px
+  --sc-radius-full: 999px;
+}

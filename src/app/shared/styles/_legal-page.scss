@@ -1,0 +1,43 @@
+// Shared layout for text-heavy legal/policy pages (privacy, terms).
+.page-header .legal-updated {
+  font-size: var(--sc-font-size-body-sm);
+  color: var(--mat-sys-outline);
+}
+
+.legal {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-space-4);
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.legal__section-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--sc-space-2);
+  margin-bottom: var(--sc-space-2);
+
+  mat-icon {
+    color: var(--sc-color-ai);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: var(--sc-font-size-h4);
+  }
+}
+
+.legal__section p {
+  color: var(--mat-sys-on-surface-variant);
+  margin: 0 0 var(--sc-space-2);
+}
+
+.legal__section ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--mat-sys-on-surface-variant);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-space-1);
+}

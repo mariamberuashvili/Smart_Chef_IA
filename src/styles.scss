@@ -1,0 +1,86 @@
+// SmartChef AI design system entry point.
+// Angular Material theming: see styles/_theme.scss.
+// Brand tokens: see styles/_colors.scss, _typography.scss, _spacing.scss,
+// _radius.scss, _shadows.scss. Learn more about Material theming at
+// https://material.angular.dev/guide/theming
+@use 'styles/breakpoints';
+@use 'styles/theme';
+@use 'styles/colors';
+@use 'styles/typography';
+@use 'styles/spacing';
+@use 'styles/radius';
+@use 'styles/shadows';
+
+html {
+  height: 100%;
+  @include theme.light-theme;
+
+  // Toggled by ThemeService (adds/removes this class on <html>).
+  &.dark-theme {
+    @include theme.dark-theme;
+  }
+}
+
+body {
+  // Set a default background, font and text colors for the application using
+  // Angular Material's system-level CSS variables. Learn more about these
+  // variables at https://material.angular.dev/guide/system-variables
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+  transition: background-color 0.2s ease, color 0.2s ease;
+
+  // Reset the user agent margin.
+  margin: 0;
+  height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--sc-font-heading);
+  font-weight: var(--sc-font-weight-semibold);
+}
+
+// The body's `font:` shorthand sets a fixed line-height sized for body
+// copy. Headings override font-size but not line-height, so without this
+// they inherit that small fixed value — for large heading sizes it's
+// shorter than the glyphs themselves, and wrapped lines overlap.
+h1 {
+  line-height: var(--sc-line-height-h1);
+}
+
+h2 {
+  line-height: var(--sc-line-height-h2);
+}
+
+h3 {
+  line-height: var(--sc-line-height-h3);
+}
+
+h4 {
+  line-height: var(--sc-line-height-h4);
+}
+
+a {
+  color: inherit;
+}
+
+// Iconography: Material Symbols Outlined (see index.html + MAT_ICON_DEFAULT_OPTIONS
+// in app.config.ts). Fixed axes keep every icon at the same visual weight.
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}

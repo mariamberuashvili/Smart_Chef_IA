@@ -1,0 +1,43 @@
+<mat-form-field [appearance]="appearance()" class="app-input">
+  @if (label()) {
+    <mat-label>{{ label() }}</mat-label>
+  }
+
+  @if (prefixIcon()) {
+    <mat-icon matPrefix>{{ prefixIcon() }}</mat-icon>
+  }
+
+  <input
+    matInput
+    [type]="resolvedType()"
+    [placeholder]="placeholder()"
+    [required]="required()"
+    [disabled]="disabled()"
+    [value]="value()"
+    [errorStateMatcher]="errorStateMatcher"
+    (input)="onInput($any($event.target).value)"
+    (blur)="onBlur()"
+  />
+
+  @if (type() === 'password') {
+    <button
+      mat-icon-button
+      matSuffix
+      type="button"
+      [attr.aria-label]="showPassword() ? 'Hide password' : 'Show password'"
+      (click)="togglePasswordVisibility()"
+    >
+      <mat-icon>{{ showPassword() ? 'visibility_off' : 'visibility' }}</mat-icon>
+    </button>
+  } @else if (suffixIcon()) {
+    <mat-icon matSuffix>{{ suffixIcon() }}</mat-icon>
+  }
+
+  @if (hint() && !errorMessage()) {
+    <mat-hint>{{ hint() }}</mat-hint>
+  }
+
+  @if (errorMessage()) {
+    <mat-error>{{ errorMessage() }}</mat-error>
+  }
+</mat-form-field>

@@ -1,0 +1,30 @@
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  width: 17.5rem;
+  height: 100%;
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: var(--sc-space-2);
+    padding: var(--sc-space-4) var(--sc-space-4) 0;
+    font-weight: var(--sc-font-weight-semibold);
+    font-family: var(--sc-font-heading);
+  }
+
+  &__back {
+    justify-content: flex-start;
+    margin: var(--sc-space-2) var(--sc-space-2) var(--sc-space-1);
+    color: var(--mat-sys-on-surface-variant);
+
+    mat-icon {
+      margin-right: var(--sc-space-1);
+    }
+  }
+}
+
+.is-active {
+  color: var(--mat-sys-primary);
+  background-color: var(--mat-sys-primary-container);
+}

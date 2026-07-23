@@ -1,0 +1,68 @@
+<mat-toolbar class="navbar" @slideDown>
+  <button
+    class="navbar__toggle"
+    mat-icon-button
+    type="button"
+    [attr.aria-label]="'nav.toggleMenu' | translate"
+    (click)="menuToggle.emit()"
+  >
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <a class="navbar__brand" routerLink="/">
+    <mat-icon aria-hidden="true">restaurant_menu</mat-icon>
+    <span>SmartChef AI</span>
+  </a>
+
+  <span class="navbar__spacer"></span>
+
+  <button
+    mat-icon-button
+    type="button"
+    [attr.aria-label]="'nav.toggleTheme' | translate"
+    (click)="theme.toggle()"
+  >
+    <mat-icon>{{ theme.mode() === 'dark' ? 'light_mode' : 'dark_mode' }}</mat-icon>
+  </button>
+
+  <button
+    mat-icon-button
+    type="button"
+    [matMenuTriggerFor]="languageMenu"
+    [attr.aria-label]="'nav.changeLanguage' | translate"
+  >
+    <mat-icon>translate</mat-icon>
+  </button>
+  <mat-menu #languageMenu="matMenu">
+    @for (lang of languages; track lang) {
+      <button mat-menu-item (click)="selectLanguage(lang)">
+        {{ 'nav.lang.' + lang | translate }}
+      </button>
+    }
+  </mat-menu>
+
+  @if (auth.isAuthenticated()) {
+    <button
+      mat-icon-button
+      type="button"
+      [matMenuTriggerFor]="accountMenu"
+      [attr.aria-label]="'nav.account' | translate"
+    >
+      <mat-icon>account_circle</mat-icon>
+    </button>
+    <mat-menu #accountMenu="matMenu">
+      <div class="navbar__account-name">
+        {{ auth.user()?.displayName || auth.user()?.email }}
+      </div>
+      <mat-divider />
+      <button mat-menu-item (click)="logout()">
+        <mat-icon>logout</mat-icon>
+        <span>{{ 'sidebar.logout' | translate }}</span>
+      </button>
+    </mat-menu>
+  } @else {
+    <a mat-icon-button routerLink="/login" [attr.aria-label]="'nav.login' | translate">
+      <mat-icon>account_circle</mat-icon>
+    </a>
+  }
+</mat-toolbar>

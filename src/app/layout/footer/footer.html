@@ -1,0 +1,28 @@
+<footer class="footer">
+  <div class="footer__main">
+    <div class="footer__brand">
+      <div class="footer__brand-name">
+        <mat-icon aria-hidden="true">restaurant_menu</mat-icon>
+        <span>SmartChef AI</span>
+      </div>
+      <p class="footer__tagline">{{ 'footer.tagline' | translate }}</p>
+    </div>
+
+    <div class="footer__columns">
+      @for (column of columns; track column.title) {
+        <div class="footer__column">
+          <h3>{{ column.title | translate }}</h3>
+          <ul>
+            @for (link of column.links; track link.label) {
+              <li><a [routerLink]="link.path">{{ link.label | translate }}</a></li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; {{ year }} SmartChef AI. {{ 'footer.rights' | translate }}</p>
+  </div>
+</footer>

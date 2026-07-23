@@ -1,0 +1,71 @@
+@use 'sass:map';
+@use '@angular/material' as mat;
+
+// Brand color tokens, derived from the same M3 tonal palettes that drive
+// the Angular Material theme (see _theme.scss). Custom, non-Material UI
+// should read from these `--sc-color-*` variables instead of Material's
+// internal `--mat-sys-*` tokens, so the two can be re-themed independently.
+//
+// - AI / technology -> violet (primary)
+// - Nutrition / fresh -> green (tertiary)
+
+@function ai-tone($tone) {
+  @return map.get(mat.$violet-palette, $tone);
+}
+
+@function nutrition-tone($tone) {
+  @return map.get(mat.$green-palette, $tone);
+}
+
+:root {
+  --sc-color-ai: #{ai-tone(40)};
+  --sc-color-on-ai: #{ai-tone(100)};
+  --sc-color-ai-container: #{ai-tone(90)};
+  --sc-color-on-ai-container: #{ai-tone(10)};
+
+  --sc-color-nutrition: #{nutrition-tone(40)};
+  --sc-color-on-nutrition: #{nutrition-tone(100)};
+  --sc-color-nutrition-container: #{nutrition-tone(90)};
+  --sc-color-on-nutrition-container: #{nutrition-tone(10)};
+
+  --sc-color-success: #{nutrition-tone(40)};
+  --sc-color-on-success: #{nutrition-tone(100)};
+  --sc-color-warning: #7a5900;
+  --sc-color-on-warning: #ffffff;
+  --sc-color-warning-container: #ffdea6;
+  --sc-color-on-warning-container: #271900;
+  --sc-color-info: #{ai-tone(40)};
+  --sc-color-on-info: #{ai-tone(100)};
+
+  // Aliased to Material's system error tokens: errors (e.g. failed AI
+  // generation, form validation) should look identical everywhere.
+  --sc-color-error: var(--mat-sys-error);
+  --sc-color-on-error: var(--mat-sys-on-error);
+
+  --sc-gradient-brand: linear-gradient(135deg, #{ai-tone(40)} 0%, #{nutrition-tone(40)} 100%);
+  --sc-gradient-brand-soft: linear-gradient(135deg, #{ai-tone(90)} 0%, #{nutrition-tone(90)} 100%);
+}
+
+:root.dark-theme {
+  --sc-color-ai: #{ai-tone(80)};
+  --sc-color-on-ai: #{ai-tone(20)};
+  --sc-color-ai-container: #{ai-tone(30)};
+  --sc-color-on-ai-container: #{ai-tone(90)};
+
+  --sc-color-nutrition: #{nutrition-tone(80)};
+  --sc-color-on-nutrition: #{nutrition-tone(20)};
+  --sc-color-nutrition-container: #{nutrition-tone(30)};
+  --sc-color-on-nutrition-container: #{nutrition-tone(90)};
+
+  --sc-color-success: #{nutrition-tone(80)};
+  --sc-color-on-success: #{nutrition-tone(20)};
+  --sc-color-warning: #ffdea6;
+  --sc-color-on-warning: #3f2e00;
+  --sc-color-warning-container: #5c4200;
+  --sc-color-on-warning-container: #ffdea6;
+  --sc-color-info: #{ai-tone(80)};
+  --sc-color-on-info: #{ai-tone(20)};
+
+  --sc-gradient-brand: linear-gradient(135deg, #{ai-tone(70)} 0%, #{nutrition-tone(70)} 100%);
+  --sc-gradient-brand-soft: linear-gradient(135deg, #{ai-tone(30)} 0%, #{nutrition-tone(30)} 100%);
+}

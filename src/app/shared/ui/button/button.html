@@ -1,0 +1,32 @@
+@if (variant() === 'icon') {
+  <button
+    mat-icon-button
+    [type]="type()"
+    [disabled]="isDisabled()"
+    [attr.aria-label]="ariaLabel()"
+    class="app-button app-button--size-{{ size() }} app-button--color-{{ color() }}"
+    (click)="onClick($event)"
+  >
+    @if (loading()) {
+      <mat-spinner [diameter]="spinnerDiameter()" />
+    } @else if (icon()) {
+      <mat-icon>{{ icon() }}</mat-icon>
+    }
+  </button>
+} @else {
+  <button
+    [matButton]="materialAppearance()"
+    [type]="type()"
+    [disabled]="isDisabled()"
+    [attr.aria-label]="ariaLabel()"
+    class="app-button app-button--size-{{ size() }} app-button--color-{{ color() }}"
+    (click)="onClick($event)"
+  >
+    @if (loading()) {
+      <mat-spinner [diameter]="spinnerDiameter()" />
+    } @else if (icon()) {
+      <mat-icon>{{ icon() }}</mat-icon>
+    }
+    <ng-content />
+  </button>
+}

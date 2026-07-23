@@ -1,0 +1,53 @@
+<div class="auth-shell">
+  <app-card class="auth-card" appearance="raised">
+    <div class="auth-header">
+      <div class="auth-header__icon">
+        <mat-icon>lock</mat-icon>
+      </div>
+      <h1>{{ 'auth.login.title' | translate }}</h1>
+      <p>{{ 'auth.login.subtitle' | translate }}</p>
+    </div>
+
+    <form class="auth-form" [formGroup]="form" (ngSubmit)="onSubmit()">
+      @if (formErrorKey()) {
+        <p class="auth-error auth-error--banner">{{ formErrorKey()! | translate }}</p>
+      }
+
+      <app-input
+        [label]="'auth.login.emailLabel' | translate"
+        [placeholder]="'auth.login.emailPlaceholder' | translate"
+        type="email"
+        prefixIcon="mail"
+        [required]="true"
+        formControlName="email"
+        [errorMessage]="emailErrorKey() ? (emailErrorKey()! | translate) : undefined"
+      />
+
+      <app-input
+        [label]="'auth.login.passwordLabel' | translate"
+        [placeholder]="'auth.login.passwordPlaceholder' | translate"
+        type="password"
+        prefixIcon="lock"
+        [required]="true"
+        formControlName="password"
+        [errorMessage]="passwordErrorKey() ? (passwordErrorKey()! | translate) : undefined"
+      />
+
+      <div class="auth-options">
+        <mat-checkbox class="auth-checkbox" formControlName="rememberMe">
+          {{ 'auth.login.rememberMe' | translate }}
+        </mat-checkbox>
+        <a class="auth-link" routerLink="/recover-password">{{ 'auth.login.forgotPassword' | translate }}</a>
+      </div>
+
+      <app-button class="auth-submit" type="submit" [disabled]="form.invalid" [loading]="submitting()">
+        {{ 'auth.login.submit' | translate }}
+      </app-button>
+    </form>
+
+    <p class="auth-footer">
+      {{ 'auth.login.noAccount' | translate }}
+      <a class="auth-link" routerLink="/register">{{ 'auth.login.createAccount' | translate }}</a>
+    </p>
+  </app-card>
+</div>

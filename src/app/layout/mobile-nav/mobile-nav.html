@@ -1,0 +1,31 @@
+<div class="mobile-nav">
+  <div class="mobile-nav__brand">
+    <mat-icon aria-hidden="true">restaurant_menu</mat-icon>
+    <span>SmartChef AI</span>
+  </div>
+
+  <button
+    mat-button
+    type="button"
+    class="mobile-nav__back"
+    (click)="closed.emit()"
+  >
+    <mat-icon>arrow_back</mat-icon>
+    {{ 'nav.back' | translate }}
+  </button>
+
+  <mat-nav-list>
+    @for (link of links; track link.label) {
+      <a
+        mat-list-item
+        [routerLink]="link.path"
+        routerLinkActive="is-active"
+        [routerLinkActiveOptions]="{ exact: link.path === '/' }"
+        (click)="linkActivated.emit()"
+      >
+        <mat-icon matListItemIcon>{{ link.icon }}</mat-icon>
+        <span matListItemTitle>{{ link.label | translate }}</span>
+      </a>
+    }
+  </mat-nav-list>
+</div>

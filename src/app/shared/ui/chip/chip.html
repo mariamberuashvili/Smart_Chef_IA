@@ -1,0 +1,14 @@
+<mat-chip
+  class="app-chip app-chip--color-{{ color() }}"
+  [disabled]="disabled()"
+  [disableRipple]="true"
+  (removed)="removed.emit()"
+>
+  @if (icon()) {
+    <mat-icon matChipAvatar>{{ icon() }}</mat-icon>
+  }
+  <ng-content />
+  @if (removable()) {
+    <mat-icon matChipRemove>cancel</mat-icon>
+  }
+</mat-chip>

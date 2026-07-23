@@ -1,0 +1,32 @@
+@use '@angular/material' as mat;
+
+// Angular Material M3 theme. Primary (violet) reads as AI/technology,
+// tertiary (green) reads as nutrition/freshness — the two pillars of the
+// SmartChef AI brand. Both mixins share the same palettes so light/dark
+// stay perceptually consistent.
+
+@mixin light-theme {
+  @include mat.theme(
+    (
+      color: (
+        theme-type: light,
+        primary: mat.$violet-palette,
+        tertiary: mat.$green-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}
+
+@mixin dark-theme {
+  @include mat.theme(
+    (
+      color: (
+        theme-type: dark,
+        primary: mat.$violet-palette,
+        tertiary: mat.$green-palette,
+      ),
+    )
+  );
+}

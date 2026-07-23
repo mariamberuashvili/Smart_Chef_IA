@@ -1,0 +1,36 @@
+<header class="page-header">
+  <app-chip color="primary">{{ 'about.hero.eyebrow' | translate }}</app-chip>
+  <h1>{{ 'about.hero.title' | translate }}</h1>
+  <p>{{ 'about.hero.subtitle' | translate }}</p>
+</header>
+
+<div class="page-container about">
+  <section class="about__block">
+    <h2>{{ 'about.mission.title' | translate }}</h2>
+    <p>{{ 'about.mission.body' | translate }}</p>
+  </section>
+
+  <section class="about__block">
+    <h2>{{ 'about.values.title' | translate }}</h2>
+    <div class="about__values-grid" @staggerList>
+      @for (value of values; track value.key) {
+        <app-card class="value-card" appearance="outlined">
+          <mat-icon class="value-card__icon">{{ value.icon }}</mat-icon>
+          <h3>{{ 'about.values.items.' + value.key + '.title' | translate }}</h3>
+          <p>{{ 'about.values.items.' + value.key + '.description' | translate }}</p>
+        </app-card>
+      }
+    </div>
+  </section>
+
+  <section class="about__block">
+    <h2>{{ 'about.story.title' | translate }}</h2>
+    <p>{{ 'about.story.body' | translate }}</p>
+  </section>
+
+  <section class="about__cta" @fadeIn>
+    <h2>{{ 'about.cta.title' | translate }}</h2>
+    <p>{{ 'about.cta.subtitle' | translate }}</p>
+    <a mat-flat-button routerLink="/recipes">{{ 'about.cta.button' | translate }}</a>
+  </section>
+</div>

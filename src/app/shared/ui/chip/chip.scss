@@ -1,0 +1,30 @@
+:host {
+  display: inline-flex;
+}
+
+// `color` is a no-op on MatChip under M3 themes; override its public
+// component tokens directly instead. `neutral` is Material's own default.
+.app-chip--color-primary {
+  --mat-chip-elevated-container-color: var(--mat-sys-primary-container);
+  --mat-chip-label-text-color: var(--mat-sys-on-primary-container);
+}
+
+.app-chip--color-tertiary {
+  --mat-chip-elevated-container-color: var(--mat-sys-tertiary-container);
+  --mat-chip-label-text-color: var(--mat-sys-on-tertiary-container);
+}
+
+.app-chip--color-success {
+  --mat-chip-elevated-container-color: var(--sc-color-nutrition-container);
+  --mat-chip-label-text-color: var(--sc-color-on-nutrition-container);
+}
+
+.app-chip--color-warning {
+  --mat-chip-elevated-container-color: var(--sc-color-warning-container);
+  --mat-chip-label-text-color: var(--sc-color-on-warning-container);
+}
+
+.app-chip--color-error {
+  --mat-chip-elevated-container-color: var(--mat-sys-error-container);
+  --mat-chip-label-text-color: var(--mat-sys-on-error-container);
+}

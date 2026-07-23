@@ -1,0 +1,489 @@
+{
+  "nav": {
+    "home": "Home",
+    "chefAi": "AI Chef",
+    "recipes": "Recipes",
+    "favorites": "Favorites",
+    "about": "About SmartChef AI",
+    "contact": "Contact",
+    "toggleTheme": "Toggle theme",
+    "changeLanguage": "Change language",
+    "toggleMenu": "Open menu",
+    "back": "Back",
+    "account": "Account",
+    "login": "Sign in",
+    "lang": {
+      "es": "Español",
+      "en": "English",
+      "ca": "Català"
+    }
+  },
+  "footer": {
+    "tagline": "Turn the ingredients you already have into delicious recipes, generated with artificial intelligence.",
+    "product": {
+      "title": "Product",
+      "recipes": "Recipes",
+      "chefAi": "AI Chef"
+    },
+    "company": {
+      "title": "Company",
+      "about": "About SmartChef AI"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy policy"
+    },
+    "rights": "All rights reserved."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "AI + Nutrition",
+      "title": "Cook amazing meals with what you already have",
+      "subtitle": "SmartChef AI turns your ingredients into personalized recipes instantly, powered by artificial intelligence.",
+      "primaryCta": "Explore recipes",
+      "secondaryCta": "How it works"
+    },
+    "features": {
+      "title": "Everything you need to cook better",
+      "ai": {
+        "title": "AI-powered recipes",
+        "description": "Generate unique recipes tailored to your taste and what you have available."
+      },
+      "pantry": {
+        "title": "Use what you already have",
+        "description": "Enter the ingredients in your pantry and discover what you can cook."
+      },
+      "favorites": {
+        "title": "Save your favorites",
+        "description": "Save your favorite recipes to come back to whenever you want."
+      },
+      "multilanguage": {
+        "title": "Multilanguage",
+        "description": "Available in multiple languages, adapted to every user."
+      }
+    },
+    "steps": {
+      "title": "How it works",
+      "one": {
+        "title": "Add your ingredients",
+        "description": "Tell us what you have available in your kitchen."
+      },
+      "two": {
+        "title": "AI generates your recipe",
+        "description": "Get a personalized recipe in seconds."
+      },
+      "three": {
+        "title": "Cook and enjoy",
+        "description": "Follow the steps and save the recipe if you liked it."
+      }
+    },
+    "benefits": {
+      "title": "Why people love SmartChef AI",
+      "subtitle": "Less indecision, less waste, and meals you actually feel like cooking.",
+      "items": {
+        "time": {
+          "title": "Save time every day",
+          "description": "Stop staring at the fridge wondering what to cook — get a recipe in seconds."
+        },
+        "waste": {
+          "title": "Reduce food waste",
+          "description": "Use up the ingredients you already have before they go bad."
+        },
+        "health": {
+          "title": "Eat more balanced meals",
+          "description": "Get recipes designed to fit your goals and preferences."
+        },
+        "learn": {
+          "title": "Learn as you cook",
+          "description": "Discover new techniques and combinations every week."
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "Artificial Intelligence",
+      "title": "AI-generated recipes, tailored to you",
+      "description": "Our AI engine understands your ingredients, preferences and restrictions to suggest recipes that are actually tailored to you, not generic.",
+      "points": {
+        "p1": "Adapts to the ingredients you have available",
+        "p2": "Accounts for preferences, allergies and restrictions",
+        "p3": "Improves with every recipe you rate"
+      }
+    },
+    "nutrition": {
+      "eyebrow": "Nutrition",
+      "title": "Nutritional information in every recipe",
+      "description": "Every recipe includes a nutritional estimate so you can make informed decisions without the hassle.",
+      "points": {
+        "p1": "Estimated calories and macronutrients",
+        "p2": "Recipes adaptable to different goals",
+        "p3": "Common allergen warnings"
+      }
+    },
+    "pwa": {
+      "eyebrow": "Progressive web app",
+      "title": "Take it with you, online or off",
+      "description": "Install SmartChef AI on your phone or computer in one step and access your recipes even without an internet connection.",
+      "points": {
+        "p1": "One-tap install, no app store required",
+        "p2": "Quick access from your home screen",
+        "p3": "Works on a limited connection or offline"
+      }
+    },
+    "cta": {
+      "title": "Ready to start cooking?",
+      "subtitle": "Discover new recipes every day, tailored to you.",
+      "button": "Get started"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": {
+        "q1": {
+          "question": "Is SmartChef AI free?",
+          "answer": "Yes, you can start using the main features at no cost."
+        },
+        "q2": {
+          "question": "Do I need to create an account?",
+          "answer": "Not to explore recipes; some features like saving favorites will require signing in soon."
+        },
+        "q3": {
+          "question": "Does it work in my language?",
+          "answer": "Yes, the app is available in multiple languages and will keep growing."
+        },
+        "q4": {
+          "question": "How does the AI generate recipes?",
+          "answer": "It combines your ingredients and preferences with a nutrition knowledge base using RAG technology."
+        },
+        "q5": {
+          "question": "Is my data safe?",
+          "answer": "Privacy is a priority; we only use your data to personalize your experience."
+        }
+      }
+    }
+  },
+  "recipes": {
+    "title": "Recipes",
+    "description": "This section will be available very soon. Here you'll be able to explore and generate recipes with AI."
+  },
+  "favorites": {
+    "title": "Favorites",
+    "description": "This section will be available very soon. Here you'll be able to save your favorite recipes."
+  },
+  "about": {
+    "title": "About us",
+    "hero": {
+      "eyebrow": "Our story",
+      "title": "About SmartChef AI",
+      "subtitle": "We started with a simple idea: nobody should be stuck not knowing what to cook with what they already have at home."
+    },
+    "mission": {
+      "title": "Our mission",
+      "body": "To help you cook better, waste less food, and enjoy the process, by combining artificial intelligence with practical, accessible nutrition for everyone."
+    },
+    "values": {
+      "title": "What drives us",
+      "items": {
+        "waste": {
+          "title": "Less waste",
+          "description": "We believe the best recipe is the one that makes the most of what's already in your pantry."
+        },
+        "accessibility": {
+          "title": "Accessible to everyone",
+          "description": "We design a simple experience, available in multiple languages and on any device."
+        },
+        "trust": {
+          "title": "Trust in your data",
+          "description": "We handle your information with care and never sell it to third parties."
+        },
+        "innovation": {
+          "title": "Purposeful innovation",
+          "description": "We use AI to solve an everyday problem, not because it's trendy, but because it works."
+        }
+      }
+    },
+    "story": {
+      "title": "How we started",
+      "body": "SmartChef AI was born from a very common frustration: opening the fridge, seeing a handful of loose ingredients, and not knowing what to cook with them. We decided to combine artificial intelligence with nutritional knowledge to turn that moment of indecision into a ready recipe in seconds."
+    },
+    "cta": {
+      "title": "Join the adventure",
+      "subtitle": "Discover how SmartChef AI can transform the way you cook.",
+      "button": "Explore recipes"
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "eyebrow": "Let's talk",
+    "subtitle": "Have questions, suggestions, or want to report an issue? We're here to help.",
+    "channels": {
+      "email": {
+        "title": "Email",
+        "value": "hola@smartchef.ai"
+      },
+      "hours": {
+        "title": "Support hours",
+        "value": "Monday to Friday, 9am - 6pm"
+      },
+      "help": {
+        "title": "Looking for quick answers?",
+        "value": "Visit our Help Center"
+      }
+    },
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "How can we help?",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us in detail what you need...",
+      "submit": "Send message",
+      "successTitle": "Message sent!",
+      "successMessage": "Thanks for reaching out. We'll get back to you as soon as possible.",
+      "sendAnother": "Send another message",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "emailRequired": "Enter your email address.",
+        "emailInvalid": "Enter a valid email address.",
+        "subjectRequired": "Enter a subject.",
+        "messageRequired": "Write your message.",
+        "messageMinLength": "Message must be at least 10 characters."
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved."
+  },
+  "privacy": {
+    "eyebrow": "Your privacy",
+    "title": "Privacy Policy",
+    "subtitle": "At SmartChef AI we take the privacy of your data seriously. Here's what information we collect, how we use it, and what rights you have.",
+    "lastUpdated": "Last updated: July 2026",
+    "sections": {
+      "intro": {
+        "title": "Introduction",
+        "body": "This Privacy Policy describes how SmartChef AI collects, uses, and protects the information you provide when using the app. By using SmartChef AI, you accept the practices described in this document."
+      },
+      "dataCollected": {
+        "title": "What data we collect",
+        "body": "We only collect the data needed to provide the service:",
+        "items": {
+          "account": "Account data, such as your name and email address, if you sign up.",
+          "usage": "Usage data, such as the ingredients you enter and the recipes you generate or save.",
+          "device": "Basic technical data, such as device type, language, and app preferences."
+        }
+      },
+      "dataUse": {
+        "title": "How we use your data",
+        "body": "We use your data to generate personalized recipes, save your favorites, remember your language and theme preferences, and improve the quality of our service. We never sell your personal data."
+      },
+      "cookies": {
+        "title": "Cookies and local storage",
+        "body": "We use your browser's local storage to remember your language, theme, and session, in order to give you a smoother experience. You can clear this data at any time from your browser settings."
+      },
+      "sharing": {
+        "title": "Data sharing",
+        "body": "We don't share your personal data with third parties for commercial purposes. We may only share limited information with technology providers who help us operate the service, always under confidentiality agreements."
+      },
+      "rights": {
+        "title": "Your rights",
+        "body": "You can exercise the following rights over your personal data at any time:",
+        "items": {
+          "access": "Access the data we hold about you.",
+          "rectify": "Request correction of inaccurate data.",
+          "delete": "Request deletion of your account and your data.",
+          "portability": "Request a copy of your data in a portable format.",
+          "object": "Object to the processing of your data in certain circumstances."
+        }
+      },
+      "security": {
+        "title": "Data security",
+        "body": "We apply reasonable technical and organizational measures to protect your information against unauthorized access, loss, or alteration."
+      },
+      "changes": {
+        "title": "Changes to this policy",
+        "body": "We may update this Privacy Policy from time to time. We'll notify you of significant changes through the app itself."
+      },
+      "contact": {
+        "title": "Contact",
+        "body": "If you have questions about this Privacy Policy or how your data is handled, you can write to us from our contact page."
+      }
+    }
+  },
+  "terms": {
+    "eyebrow": "Before you start",
+    "title": "Terms and Conditions",
+    "subtitle": "These terms govern your use of SmartChef AI. By accessing or using the app, you agree to comply with them.",
+    "lastUpdated": "Last updated: July 2026",
+    "sections": {
+      "acceptance": {
+        "title": "Acceptance of terms",
+        "body": "By using SmartChef AI you accept these Terms and Conditions in full. If you disagree with any of them, you must not use the app."
+      },
+      "useOfService": {
+        "title": "Use of the service",
+        "body": "SmartChef AI lets you generate recipes from the ingredients you enter. You agree to use the service responsibly and not for unlawful or fraudulent purposes."
+      },
+      "accounts": {
+        "title": "User accounts",
+        "body": "Some features, such as saving favorite recipes, require creating an account. You're responsible for keeping your credentials confidential and for all activity that occurs under your account."
+      },
+      "aiContent": {
+        "title": "AI-generated content",
+        "body": "Recipes are generated using artificial intelligence and may contain errors or inaccuracies. Nutritional information is an estimate and doesn't replace advice from a health professional. Use your judgment, especially if you have allergies or dietary restrictions."
+      },
+      "intellectualProperty": {
+        "title": "Intellectual property",
+        "body": "The design, branding, and software of SmartChef AI belong to its creators. You may use generated content for personal use, but you may not reproduce or redistribute the app without authorization."
+      },
+      "liability": {
+        "title": "Limitation of liability",
+        "body": "SmartChef AI is provided \"as is\". We don't guarantee the service will be error-free at all times, and we're not liable for damages arising from the use of the recipes or information provided."
+      },
+      "changesToService": {
+        "title": "Changes to the service",
+        "body": "We may modify, suspend, or discontinue any part of the service at any time, including the availability of certain features."
+      },
+      "governingLaw": {
+        "title": "Governing law",
+        "body": "These Terms are governed by the applicable law of your country of residence, unless stated otherwise."
+      },
+      "contact": {
+        "title": "Contact",
+        "body": "If you have questions about these Terms and Conditions, you can write to us from our contact page."
+      }
+    }
+  },
+  "help": {
+    "eyebrow": "How can we help?",
+    "title": "Help Center",
+    "subtitle": "Find quick answers to the most frequently asked questions about SmartChef AI.",
+    "searchPlaceholder": "Search the help center...",
+    "noResults": "We couldn't find any results for your search.",
+    "items": {
+      "q1": {
+        "question": "How do I generate my first recipe?",
+        "answer": "Go to the Recipes section, enter the ingredients you have available, and let the AI suggest a personalized recipe."
+      },
+      "q2": {
+        "question": "How do I save a recipe to my favorites?",
+        "answer": "Tap the heart icon on any recipe to add it to your favorites list and find it easily later."
+      },
+      "q3": {
+        "question": "Can I change the app's language?",
+        "answer": "Yes. Tap the translate icon in the navigation bar and choose between Spanish, English, or Catalan."
+      },
+      "q4": {
+        "question": "Do I need an account to use SmartChef AI?",
+        "answer": "It's not required to explore recipes, but you'll need to sign in to save favorites and sync your data."
+      },
+      "q5": {
+        "question": "I forgot my password, what do I do?",
+        "answer": "On the sign-in screen, tap \"Forgot your password?\" and follow the instructions to reset it."
+      },
+      "q6": {
+        "question": "Is the nutritional information accurate?",
+        "answer": "It's an estimate for guidance only. If you have allergies or medical restrictions, always consult a professional."
+      },
+      "q7": {
+        "question": "Can I install SmartChef AI as an app?",
+        "answer": "Yes, it's a progressive web app: you can install it from your browser and use it even offline."
+      },
+      "q8": {
+        "question": "How do I contact the support team?",
+        "answer": "You can write to us any time from our contact page."
+      }
+    },
+    "contactCta": {
+      "title": "Can't find what you're looking for?",
+      "subtitle": "Our team is happy to help with any other question.",
+      "button": "Contact support"
+    }
+  },
+  "placeholder": {
+    "backHome": "Back to home"
+  },
+  "sidebar": {
+    "guest": "Guest",
+    "profile": "My profile",
+    "myRecipes": "My recipes",
+    "favorites": "Favorites",
+    "settings": "Settings",
+    "soon": "Coming soon",
+    "logout": "Log out"
+  },
+  "auth": {
+    "login": {
+      "eyebrow": "Welcome back",
+      "title": "Sign in",
+      "subtitle": "Access your account to save and manage your favorite recipes.",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Your password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot your password?",
+      "submit": "Sign in",
+      "noAccount": "Don't have an account?",
+      "createAccount": "Sign up",
+      "errors": {
+        "emailRequired": "Enter your email address.",
+        "emailInvalid": "Enter a valid email address.",
+        "passwordRequired": "Enter your password."
+      }
+    },
+    "register": {
+      "eyebrow": "Join SmartChef AI",
+      "title": "Create your account",
+      "subtitle": "Sign up for free and start generating personalized AI recipes.",
+      "nameLabel": "Full name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Create a password",
+      "confirmPasswordLabel": "Confirm password",
+      "confirmPasswordPlaceholder": "Repeat your password",
+      "termsLabel": "I agree to the terms and conditions",
+      "submit": "Create account",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in",
+      "errors": {
+        "nameRequired": "Enter your name.",
+        "emailRequired": "Enter your email address.",
+        "emailInvalid": "Enter a valid email address.",
+        "passwordRequired": "Enter a password.",
+        "passwordMinLength": "Password must be at least 8 characters.",
+        "confirmPasswordRequired": "Confirm your password.",
+        "passwordMismatch": "Passwords don't match.",
+        "termsRequired": "You must agree to the terms and conditions."
+      }
+    },
+    "recoverPassword": {
+      "eyebrow": "Recover access",
+      "title": "Recover your password",
+      "subtitle": "Enter your email address and we'll send you instructions to reset your password.",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@example.com",
+      "submit": "Send instructions",
+      "backToLogin": "Back to sign in",
+      "successTitle": "Check your email",
+      "successMessage": "If an account exists for that email, you'll receive a password reset link in a few minutes.",
+      "errors": {
+        "emailRequired": "Enter your email address.",
+        "emailInvalid": "Enter a valid email address."
+      }
+    },
+    "errors": {
+      "invalidCredentials": "Email or password is incorrect.",
+      "invalidEmail": "That email address isn't valid.",
+      "userDisabled": "This account has been disabled.",
+      "emailInUse": "An account with this email already exists.",
+      "weakPassword": "Password is too weak. Use at least 6 characters.",
+      "tooManyRequests": "Too many attempts. Please try again later.",
+      "network": "Connection error. Check your internet connection.",
+      "generic": "Something went wrong. Please try again."
+    }
+  }
+}

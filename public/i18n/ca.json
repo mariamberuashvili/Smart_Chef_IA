@@ -1,0 +1,489 @@
+{
+  "nav": {
+    "home": "Inici",
+    "chefAi": "Xef IA",
+    "recipes": "Receptes",
+    "favorites": "Preferits",
+    "about": "Sobre SmartChef AI",
+    "contact": "Contacte",
+    "toggleTheme": "Canvia el tema",
+    "changeLanguage": "Canvia l'idioma",
+    "toggleMenu": "Obre el menú",
+    "back": "Enrere",
+    "account": "Compte",
+    "login": "Inicia sessió",
+    "lang": {
+      "es": "Español",
+      "en": "English",
+      "ca": "Català"
+    }
+  },
+  "footer": {
+    "tagline": "Converteix els ingredients que ja tens en receptes delicioses, generades amb intel·ligència artificial.",
+    "product": {
+      "title": "Producte",
+      "recipes": "Receptes",
+      "chefAi": "Xef IA"
+    },
+    "company": {
+      "title": "Empresa",
+      "about": "Sobre SmartChef AI"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Política de privacitat"
+    },
+    "rights": "Tots els drets reservats."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "IA + Nutrició",
+      "title": "Cuina increïble amb el que ja tens a casa",
+      "subtitle": "SmartChef AI converteix els teus ingredients en receptes personalitzades a l'instant, gràcies a la intel·ligència artificial.",
+      "primaryCta": "Explora receptes",
+      "secondaryCta": "Com funciona"
+    },
+    "features": {
+      "title": "Tot el que necessites per cuinar millor",
+      "ai": {
+        "title": "Receptes amb IA",
+        "description": "Genera receptes úniques adaptades als teus gustos i al que tens disponible."
+      },
+      "pantry": {
+        "title": "Utilitza el que ja tens",
+        "description": "Introdueix els ingredients del teu rebost i descobreix què pots cuinar."
+      },
+      "favorites": {
+        "title": "Desa els teus preferits",
+        "description": "Desa les teves receptes preferides per tornar-hi quan vulguis."
+      },
+      "multilanguage": {
+        "title": "Multilingüe",
+        "description": "Disponible en diversos idiomes, adaptat a cada usuari."
+      }
+    },
+    "steps": {
+      "title": "Com funciona",
+      "one": {
+        "title": "Afegeix els teus ingredients",
+        "description": "Indica'ns què tens disponible a la teva cuina."
+      },
+      "two": {
+        "title": "La IA genera la teva recepta",
+        "description": "Rep una recepta personalitzada en segons."
+      },
+      "three": {
+        "title": "Cuina i gaudeix",
+        "description": "Segueix els passos i desa la recepta si t'ha agradat."
+      }
+    },
+    "benefits": {
+      "title": "Per què a la gent li encanta SmartChef AI",
+      "subtitle": "Menys indecisió, menys malbaratament i àpats que realment et ve de gust cuinar.",
+      "items": {
+        "time": {
+          "title": "Estalvia temps cada dia",
+          "description": "Deixa de mirar la nevera sense saber què cuinar: la recepta arriba en segons."
+        },
+        "waste": {
+          "title": "Redueix el malbaratament",
+          "description": "Aprofita els ingredients que ja tens abans que es facin malbé."
+        },
+        "health": {
+          "title": "Menja de manera més equilibrada",
+          "description": "Rep receptes pensades per adaptar-se als teus objectius i preferències."
+        },
+        "learn": {
+          "title": "Aprèn cuinant",
+          "description": "Descobreix tècniques i combinacions noves cada setmana."
+        }
+      }
+    },
+    "ai": {
+      "eyebrow": "Intel·ligència Artificial",
+      "title": "Receptes generades per IA, a la teva mida",
+      "description": "El nostre motor d'IA entén els teus ingredients, preferències i restriccions per proposar-te receptes realment adaptades a tu, no genèriques.",
+      "points": {
+        "p1": "S'adapta als ingredients que tens disponibles",
+        "p2": "Té en compte preferències, al·lèrgies i restriccions",
+        "p3": "Millora amb cada recepta que valores"
+      }
+    },
+    "nutrition": {
+      "eyebrow": "Nutrició",
+      "title": "Informació nutricional a cada recepta",
+      "description": "Cada recepta inclou una estimació nutricional perquè puguis prendre decisions informades sense complicar-te.",
+      "points": {
+        "p1": "Estimació de calories i macronutrients",
+        "p2": "Receptes adaptables a diferents objectius",
+        "p3": "Avís d'al·lèrgens freqüents"
+      }
+    },
+    "pwa": {
+      "eyebrow": "Aplicació web progressiva",
+      "title": "Emporta-te-la, hi hagi o no connexió",
+      "description": "Instal·la SmartChef AI al mòbil o l'ordinador en un sol pas i accedeix a les teves receptes fins i tot sense connexió a internet.",
+      "points": {
+        "p1": "Instal·lació en un toc, sense botigues d'aplicacions",
+        "p2": "Accés directe des de la pantalla d'inici",
+        "p3": "Funciona amb connexió limitada o sense connexió"
+      }
+    },
+    "cta": {
+      "title": "Preparat per començar a cuinar?",
+      "subtitle": "Descobreix receptes noves cada dia, adaptades a tu.",
+      "button": "Comença ara"
+    },
+    "faq": {
+      "title": "Preguntes freqüents",
+      "items": {
+        "q1": {
+          "question": "SmartChef AI és gratuït?",
+          "answer": "Sí, pots començar a fer servir les funcions principals sense cap cost."
+        },
+        "q2": {
+          "question": "Necessito crear un compte?",
+          "answer": "No cal per explorar receptes; algunes funcions com desar preferits requeriran iniciar sessió properament."
+        },
+        "q3": {
+          "question": "Funciona en el meu idioma?",
+          "answer": "Sí, l'aplicació està disponible en diversos idiomes i seguirà creixent."
+        },
+        "q4": {
+          "question": "Com genera les receptes la IA?",
+          "answer": "Combina els teus ingredients i preferències amb una base de coneixement nutricional mitjançant tecnologia RAG."
+        },
+        "q5": {
+          "question": "Les meves dades estan segures?",
+          "answer": "La privacitat és una prioritat; només fem servir les teves dades per personalitzar la teva experiència."
+        }
+      }
+    }
+  },
+  "recipes": {
+    "title": "Receptes",
+    "description": "Aquesta secció estarà disponible ben aviat. Aquí podràs explorar i generar receptes amb IA."
+  },
+  "favorites": {
+    "title": "Preferits",
+    "description": "Aquesta secció estarà disponible ben aviat. Aquí podràs desar les teves receptes preferides."
+  },
+  "about": {
+    "title": "Sobre nosaltres",
+    "hero": {
+      "eyebrow": "La nostra història",
+      "title": "Sobre SmartChef AI",
+      "subtitle": "Vam néixer amb una idea senzilla: que ningú es quedi sense saber què cuinar amb el que ja té a casa."
+    },
+    "mission": {
+      "title": "La nostra missió",
+      "body": "Ajudar-te a cuinar millor, malbaratar menys menjar i gaudir del procés, combinant intel·ligència artificial amb nutrició pràctica i accessible per a tothom."
+    },
+    "values": {
+      "title": "El que ens mou",
+      "items": {
+        "waste": {
+          "title": "Menys malbaratament",
+          "description": "Creiem que la millor recepta és la que aprofita el que ja tens al rebost."
+        },
+        "accessibility": {
+          "title": "Accessible per a tothom",
+          "description": "Dissenyem una experiència senzilla, disponible en diversos idiomes i en qualsevol dispositiu."
+        },
+        "trust": {
+          "title": "Confiança en les teves dades",
+          "description": "Tractem la teva informació amb cura i mai la venem a tercers."
+        },
+        "innovation": {
+          "title": "Innovació amb propòsit",
+          "description": "Fem servir la IA per resoldre un problema quotidià, no per moda, sinó perquè funciona."
+        }
+      }
+    },
+    "story": {
+      "title": "Com vam començar",
+      "body": "SmartChef AI va néixer d'una frustració molt comuna: obrir la nevera, veure un grapat d'ingredients solts i no saber què cuinar-hi. Vam decidir combinar la intel·ligència artificial amb coneixement nutricional per convertir aquell moment d'indecisió en una recepta llesta en segons."
+    },
+    "cta": {
+      "title": "Uneix-te a l'aventura",
+      "subtitle": "Descobreix com SmartChef AI pot transformar la teva manera de cuinar.",
+      "button": "Explora receptes"
+    }
+  },
+  "contact": {
+    "title": "Contacte",
+    "eyebrow": "Parlem-ne",
+    "subtitle": "Tens dubtes, suggeriments o vols reportar un problema? Som aquí per ajudar-te.",
+    "channels": {
+      "email": {
+        "title": "Correu electrònic",
+        "value": "hola@smartchef.ai"
+      },
+      "hours": {
+        "title": "Horari d'atenció",
+        "value": "De dilluns a divendres, 9:00 - 18:00"
+      },
+      "help": {
+        "title": "Busques respostes ràpides?",
+        "value": "Visita el nostre Centre d'ajuda"
+      }
+    },
+    "form": {
+      "nameLabel": "Nom",
+      "namePlaceholder": "El teu nom",
+      "emailLabel": "Correu electrònic",
+      "emailPlaceholder": "tu@exemple.com",
+      "subjectLabel": "Assumpte",
+      "subjectPlaceholder": "En què et podem ajudar?",
+      "messageLabel": "Missatge",
+      "messagePlaceholder": "Explica'ns amb detall què necessites...",
+      "submit": "Envia el missatge",
+      "successTitle": "Missatge enviat!",
+      "successMessage": "Gràcies per escriure'ns. Et respondrem com més aviat millor.",
+      "sendAnother": "Envia un altre missatge",
+      "errors": {
+        "nameRequired": "Introdueix el teu nom.",
+        "emailRequired": "Introdueix el teu correu electrònic.",
+        "emailInvalid": "Introdueix un correu electrònic vàlid.",
+        "subjectRequired": "Introdueix un assumpte.",
+        "messageRequired": "Escriu el teu missatge.",
+        "messageMinLength": "El missatge ha de tenir com a mínim 10 caràcters."
+      }
+    }
+  },
+  "notFound": {
+    "title": "Pàgina no trobada",
+    "description": "La pàgina que busques no existeix o s'ha mogut."
+  },
+  "privacy": {
+    "eyebrow": "La teva privacitat",
+    "title": "Política de Privacitat",
+    "subtitle": "A SmartChef AI ens prenem seriosament la privacitat de les teves dades. Aquí expliquem quina informació recopilem, com la fem servir i quins drets tens.",
+    "lastUpdated": "Darrera actualització: juliol de 2026",
+    "sections": {
+      "intro": {
+        "title": "Introducció",
+        "body": "Aquesta Política de Privacitat descriu com SmartChef AI recopila, utilitza i protegeix la informació que ens proporciones en fer servir l'aplicació. En utilitzar SmartChef AI, acceptes les pràctiques descrites en aquest document."
+      },
+      "dataCollected": {
+        "title": "Quines dades recopilem",
+        "body": "Recopilem únicament les dades necessàries per oferir-te el servei:",
+        "items": {
+          "account": "Dades de compte, com el teu nom i correu electrònic, si et registres.",
+          "usage": "Dades d'ús, com els ingredients que introdueixes i les receptes que generes o desa.",
+          "device": "Dades tècniques bàsiques, com el tipus de dispositiu, idioma i preferències de l'aplicació."
+        }
+      },
+      "dataUse": {
+        "title": "Com fem servir les teves dades",
+        "body": "Fem servir les teves dades per generar receptes personalitzades, desar els teus preferits, recordar les teves preferències d'idioma i tema, i millorar la qualitat del nostre servei. Mai venem les teves dades personals."
+      },
+      "cookies": {
+        "title": "Cookies i emmagatzematge local",
+        "body": "Fem servir l'emmagatzematge local del teu navegador per recordar el teu idioma, tema i sessió, amb l'objectiu d'oferir-te una experiència més fluida. Pots esborrar aquestes dades en qualsevol moment des de la configuració del teu navegador."
+      },
+      "sharing": {
+        "title": "Compartició de dades",
+        "body": "No compartim les teves dades personals amb tercers amb finalitats comercials. Només podríem compartir informació limitada amb proveïdors tecnològics que ens ajuden a operar el servei, sempre sota acords de confidencialitat."
+      },
+      "rights": {
+        "title": "Els teus drets",
+        "body": "Pots exercir els següents drets sobre les teves dades personals en qualsevol moment:",
+        "items": {
+          "access": "Accedir a les dades que tenim sobre tu.",
+          "rectify": "Sol·licitar la correcció de dades inexactes.",
+          "delete": "Sol·licitar l'eliminació del teu compte i les teves dades.",
+          "portability": "Sol·licitar una còpia de les teves dades en un format portable.",
+          "object": "Oposar-te al tractament de les teves dades en determinades circumstàncies."
+        }
+      },
+      "security": {
+        "title": "Seguretat de les dades",
+        "body": "Apliquem mesures tècniques i organitzatives raonables per protegir la teva informació davant d'accessos no autoritzats, pèrdua o alteració."
+      },
+      "changes": {
+        "title": "Canvis en aquesta política",
+        "body": "Podem actualitzar aquesta Política de Privacitat ocasionalment. Et notificarem els canvis importants a través de la mateixa aplicació."
+      },
+      "contact": {
+        "title": "Contacte",
+        "body": "Si tens preguntes sobre aquesta Política de Privacitat o sobre el tractament de les teves dades, pots escriure'ns des de la nostra pàgina de contacte."
+      }
+    }
+  },
+  "terms": {
+    "eyebrow": "Abans de començar",
+    "title": "Termes i Condicions",
+    "subtitle": "Aquests termes regulen l'ús de SmartChef AI. En accedir o utilitzar l'aplicació, acceptes complir-los.",
+    "lastUpdated": "Darrera actualització: juliol de 2026",
+    "sections": {
+      "acceptance": {
+        "title": "Acceptació dels termes",
+        "body": "En utilitzar SmartChef AI acceptes aquests Termes i Condicions en la seva totalitat. Si no hi estàs d'acord, no has d'utilitzar l'aplicació."
+      },
+      "useOfService": {
+        "title": "Ús del servei",
+        "body": "SmartChef AI et permet generar receptes a partir dels ingredients que introdueixes. Et compromets a utilitzar el servei de manera responsable i a no fer-lo servir amb fins il·lícits o fraudulents."
+      },
+      "accounts": {
+        "title": "Comptes d'usuari",
+        "body": "Algunes funcions, com desar receptes preferides, requereixen crear un compte. Ets responsable de mantenir la confidencialitat de les teves credencials i de tota l'activitat que passi al teu compte."
+      },
+      "aiContent": {
+        "title": "Contingut generat per IA",
+        "body": "Les receptes es generen mitjançant intel·ligència artificial i poden contenir errors o imprecisions. La informació nutricional és orientativa i no substitueix el consell d'un professional de la salut. Fes servir el teu criteri, especialment si tens al·lèrgies o restriccions alimentàries."
+      },
+      "intellectualProperty": {
+        "title": "Propietat intel·lectual",
+        "body": "El disseny, la marca i el programari de SmartChef AI són propietat dels seus creadors. Pots fer servir el contingut generat per al teu ús personal, però no pots reproduir ni redistribuir l'aplicació sense autorització."
+      },
+      "liability": {
+        "title": "Limitació de responsabilitat",
+        "body": "SmartChef AI s'ofereix \"tal qual\". No garantim que el servei estigui lliure d'errors en tot moment i no ens fem responsables dels danys derivats de l'ús de les receptes o la informació proporcionada."
+      },
+      "changesToService": {
+        "title": "Modificacions del servei",
+        "body": "Podem modificar, suspendre o interrompre qualsevol part del servei en qualsevol moment, incloent-hi la disponibilitat de determinades funcions."
+      },
+      "governingLaw": {
+        "title": "Llei aplicable",
+        "body": "Aquests Termes es regeixen per la legislació aplicable al teu país de residència, llevat que s'indiqui el contrari."
+      },
+      "contact": {
+        "title": "Contacte",
+        "body": "Si tens dubtes sobre aquests Termes i Condicions, pots escriure'ns des de la nostra pàgina de contacte."
+      }
+    }
+  },
+  "help": {
+    "eyebrow": "En què et podem ajudar?",
+    "title": "Centre d'Ajuda",
+    "subtitle": "Troba respostes ràpides a les preguntes més freqüents sobre SmartChef AI.",
+    "searchPlaceholder": "Cerca al centre d'ajuda...",
+    "noResults": "No hem trobat resultats per a la teva cerca.",
+    "items": {
+      "q1": {
+        "question": "Com genero la meva primera recepta?",
+        "answer": "Ves a la secció Receptes, introdueix els ingredients que tens disponibles i deixa que la IA et proposi una recepta personalitzada."
+      },
+      "q2": {
+        "question": "Com desa una recepta als meus preferits?",
+        "answer": "Prem la icona de cor en qualsevol recepta per afegir-la a la teva llista de preferits i trobar-la fàcilment més tard."
+      },
+      "q3": {
+        "question": "Puc canviar l'idioma de l'aplicació?",
+        "answer": "Sí. Prem la icona de traducció a la barra de navegació i tria entre espanyol, anglès o català."
+      },
+      "q4": {
+        "question": "Necessito un compte per fer servir SmartChef AI?",
+        "answer": "No cal per explorar receptes, però necessitaràs iniciar sessió per desar preferits i sincronitzar les teves dades."
+      },
+      "q5": {
+        "question": "He oblidat la contrasenya, què faig?",
+        "answer": "A la pantalla d'inici de sessió, prem \"Has oblidat la contrasenya?\" i segueix les instruccions per restablir-la."
+      },
+      "q6": {
+        "question": "La informació nutricional és exacta?",
+        "answer": "És una estimació orientativa. Si tens al·lèrgies o restriccions mèdiques, consulta sempre un professional."
+      },
+      "q7": {
+        "question": "Puc instal·lar SmartChef AI com una aplicació?",
+        "answer": "Sí, és una aplicació web progressiva: pots instal·lar-la des del navegador i fer-la servir fins i tot sense connexió."
+      },
+      "q8": {
+        "question": "Com contacto amb l'equip de suport?",
+        "answer": "Pots escriure'ns en qualsevol moment des de la nostra pàgina de contacte."
+      }
+    },
+    "contactCta": {
+      "title": "No trobes el que busques?",
+      "subtitle": "El nostre equip estarà encantat d'ajudar-te amb qualsevol altre dubte.",
+      "button": "Contacta amb suport"
+    }
+  },
+  "placeholder": {
+    "backHome": "Torna a l'inici"
+  },
+  "sidebar": {
+    "guest": "Convidat",
+    "profile": "El meu perfil",
+    "myRecipes": "Les meves receptes",
+    "favorites": "Preferits",
+    "settings": "Configuració",
+    "soon": "Properament",
+    "logout": "Tanca sessió"
+  },
+  "auth": {
+    "login": {
+      "eyebrow": "Torna a ser benvingut",
+      "title": "Inicia sessió",
+      "subtitle": "Accedeix al teu compte per desar i gestionar les teves receptes preferides.",
+      "emailLabel": "Correu electrònic",
+      "emailPlaceholder": "tu@exemple.com",
+      "passwordLabel": "Contrasenya",
+      "passwordPlaceholder": "La teva contrasenya",
+      "rememberMe": "Recorda'm",
+      "forgotPassword": "Has oblidat la contrasenya?",
+      "submit": "Inicia sessió",
+      "noAccount": "No tens un compte?",
+      "createAccount": "Registra't",
+      "errors": {
+        "emailRequired": "Introdueix el teu correu electrònic.",
+        "emailInvalid": "Introdueix un correu electrònic vàlid.",
+        "passwordRequired": "Introdueix la teva contrasenya."
+      }
+    },
+    "register": {
+      "eyebrow": "Uneix-te a SmartChef AI",
+      "title": "Crea el teu compte",
+      "subtitle": "Registra't gratis i comença a generar receptes personalitzades amb IA.",
+      "nameLabel": "Nom complet",
+      "namePlaceholder": "El teu nom",
+      "emailLabel": "Correu electrònic",
+      "emailPlaceholder": "tu@exemple.com",
+      "passwordLabel": "Contrasenya",
+      "passwordPlaceholder": "Crea una contrasenya",
+      "confirmPasswordLabel": "Confirma la contrasenya",
+      "confirmPasswordPlaceholder": "Repeteix la contrasenya",
+      "termsLabel": "Accepto els termes i condicions",
+      "submit": "Crear compte",
+      "haveAccount": "Ja tens un compte?",
+      "signIn": "Inicia sessió",
+      "errors": {
+        "nameRequired": "Introdueix el teu nom.",
+        "emailRequired": "Introdueix el teu correu electrònic.",
+        "emailInvalid": "Introdueix un correu electrònic vàlid.",
+        "passwordRequired": "Introdueix una contrasenya.",
+        "passwordMinLength": "La contrasenya ha de tenir com a mínim 8 caràcters.",
+        "confirmPasswordRequired": "Confirma la teva contrasenya.",
+        "passwordMismatch": "Les contrasenyes no coincideixen.",
+        "termsRequired": "Has d'acceptar els termes i condicions."
+      }
+    },
+    "recoverPassword": {
+      "eyebrow": "Recupera l'accés",
+      "title": "Recupera la teva contrasenya",
+      "subtitle": "Introdueix el teu correu electrònic i t'enviarem instruccions per restablir la contrasenya.",
+      "emailLabel": "Correu electrònic",
+      "emailPlaceholder": "tu@exemple.com",
+      "submit": "Envia instruccions",
+      "backToLogin": "Torna a iniciar sessió",
+      "successTitle": "Revisa el teu correu",
+      "successMessage": "Si existeix un compte associat a aquest correu, rebràs un enllaç per restablir la contrasenya en uns minuts.",
+      "errors": {
+        "emailRequired": "Introdueix el teu correu electrònic.",
+        "emailInvalid": "Introdueix un correu electrònic vàlid."
+      }
+    },
+    "errors": {
+      "invalidCredentials": "El correu o la contrasenya no són correctes.",
+      "invalidEmail": "El correu electrònic no és vàlid.",
+      "userDisabled": "Aquest compte ha estat deshabilitat.",
+      "emailInUse": "Ja existeix un compte amb aquest correu electrònic.",
+      "weakPassword": "La contrasenya és massa feble. Fes servir com a mínim 6 caràcters.",
+      "tooManyRequests": "Massa intents. Torna-ho a provar més tard.",
+      "network": "Error de connexió. Comprova la teva connexió a internet.",
+      "generic": "S'ha produït un error. Torna-ho a provar."
+    }
+  }
+}

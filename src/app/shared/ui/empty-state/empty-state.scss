@@ -1,0 +1,27 @@
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--sc-space-2);
+  padding: var(--sc-space-8) var(--sc-space-4);
+
+  &__icon {
+    font-size: 3rem;
+    width: 3rem;
+    height: 3rem;
+    color: var(--mat-sys-outline);
+    margin-bottom: var(--sc-space-2);
+  }
+
+  &__title {
+    font-size: var(--sc-font-size-h4);
+    font-weight: var(--sc-font-weight-semibold);
+  }
+
+  &__description {
+    color: var(--mat-sys-on-surface-variant);
+    max-width: 24rem;
+    margin-bottom: var(--sc-space-2);
+  }
+}

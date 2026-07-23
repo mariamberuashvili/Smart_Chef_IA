@@ -1,0 +1,10 @@
+<app-dialog [title]="data.title ?? 'Confirmar'">
+  <p>{{ data.message }}</p>
+
+  <div dialog-actions>
+    <app-button variant="text" (clicked)="cancel()">{{ data.cancelLabel ?? 'Cancelar' }}</app-button>
+    <app-button variant="filled" [color]="data.color ?? 'primary'" (clicked)="confirm()">
+      {{ data.confirmLabel ?? 'Confirmar' }}
+    </app-button>
+  </div>
+</app-dialog>

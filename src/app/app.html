@@ -1,0 +1,21 @@
+<mat-sidenav-container class="app-shell">
+  <mat-sidenav
+    #mobileNav
+    class="app-shell__mobile-nav"
+    mode="over"
+    [opened]="isMobileNavOpen()"
+    (openedChange)="isMobileNavOpen.set($event)"
+  >
+    <app-mobile-nav (linkActivated)="mobileNav.close()" (closed)="mobileNav.close()" />
+  </mat-sidenav>
+
+  <mat-sidenav-content class="app-shell__content">
+    <app-navbar (menuToggle)="mobileNav.toggle()" />
+
+    <main class="app-shell__main">
+      <router-outlet />
+    </main>
+
+    <app-footer />
+  </mat-sidenav-content>
+</mat-sidenav-container>

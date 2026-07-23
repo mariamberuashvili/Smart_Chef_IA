@@ -1,0 +1,9 @@
+<section class="placeholder">
+  <app-empty-state
+    [icon]="icon()"
+    [title]="titleKey() | translate"
+    [description]="descriptionKey() | translate"
+    [actionLabel]="'placeholder.backHome' | translate"
+    (actionClicked)="goHome()"
+  />
+</section>

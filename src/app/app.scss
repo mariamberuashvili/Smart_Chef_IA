@@ -1,0 +1,21 @@
+:host {
+  display: block;
+}
+
+.app-shell {
+  min-height: 100dvh;
+
+  &__mobile-nav {
+    max-width: 90vw;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+
+  &__main {
+    flex: 1 1 auto;
+  }
+}

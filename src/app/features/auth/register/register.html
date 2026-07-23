@@ -1,0 +1,74 @@
+<div class="auth-shell">
+  <app-card class="auth-card" appearance="raised">
+    <div class="auth-header">
+      <div class="auth-header__icon">
+        <mat-icon>person_add</mat-icon>
+      </div>
+      <h1>{{ 'auth.register.title' | translate }}</h1>
+      <p>{{ 'auth.register.subtitle' | translate }}</p>
+    </div>
+
+    <form class="auth-form" [formGroup]="form" (ngSubmit)="onSubmit()">
+      @if (formErrorKey()) {
+        <p class="auth-error auth-error--banner">{{ formErrorKey()! | translate }}</p>
+      }
+
+      <app-input
+        [label]="'auth.register.nameLabel' | translate"
+        [placeholder]="'auth.register.namePlaceholder' | translate"
+        prefixIcon="person"
+        [required]="true"
+        formControlName="name"
+        [errorMessage]="nameErrorKey() ? (nameErrorKey()! | translate) : undefined"
+      />
+
+      <app-input
+        [label]="'auth.register.emailLabel' | translate"
+        [placeholder]="'auth.register.emailPlaceholder' | translate"
+        type="email"
+        prefixIcon="mail"
+        [required]="true"
+        formControlName="email"
+        [errorMessage]="emailErrorKey() ? (emailErrorKey()! | translate) : undefined"
+      />
+
+      <app-input
+        [label]="'auth.register.passwordLabel' | translate"
+        [placeholder]="'auth.register.passwordPlaceholder' | translate"
+        type="password"
+        prefixIcon="lock"
+        [required]="true"
+        formControlName="password"
+        [errorMessage]="passwordErrorKey() ? (passwordErrorKey()! | translate) : undefined"
+      />
+
+      <app-input
+        [label]="'auth.register.confirmPasswordLabel' | translate"
+        [placeholder]="'auth.register.confirmPasswordPlaceholder' | translate"
+        type="password"
+        prefixIcon="lock"
+        [required]="true"
+        formControlName="confirmPassword"
+        [errorMessage]="confirmPasswordErrorKey() ? (confirmPasswordErrorKey()! | translate) : undefined"
+      />
+
+      <div>
+        <mat-checkbox class="auth-checkbox" formControlName="acceptTerms">
+          {{ 'auth.register.termsLabel' | translate }}
+        </mat-checkbox>
+        @if (termsErrorKey()) {
+          <p class="auth-error">{{ termsErrorKey()! | translate }}</p>
+        }
+      </div>
+
+      <app-button class="auth-submit" type="submit" [disabled]="form.invalid" [loading]="submitting()">
+        {{ 'auth.register.submit' | translate }}
+      </app-button>
+    </form>
+
+    <p class="auth-footer">
+      {{ 'auth.register.haveAccount' | translate }}
+      <a class="auth-link" routerLink="/login">{{ 'auth.register.signIn' | translate }}</a>
+    </p>
+  </app-card>
+</div>

@@ -1,0 +1,11 @@
+:host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100dvh - 20rem);
+  padding: 2rem 1.5rem;
+}
+
+.placeholder {
+  max-width: 28rem;
+}
