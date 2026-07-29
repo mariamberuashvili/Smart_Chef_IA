@@ -1,0 +1,45 @@
+<div class="sidebar">
+  <div class="sidebar__user">
+    <div class="sidebar__avatar">
+      <mat-icon>account_circle</mat-icon>
+    </div>
+    <div class="sidebar__user-info">
+      <span class="sidebar__user-name">{{ userName() ?? ('sidebar.guest' | translate) }}</span>
+      @if (userEmail()) {
+        <span class="sidebar__user-email">{{ userEmail() }}</span>
+      }
+    </div>
+  </div>
+
+  <mat-divider />
+
+  <mat-nav-list>
+    @for (link of links; track link.label) {
+      @if (link.path && !link.disabled) {
+        <a
+          mat-list-item
+          [routerLink]="link.path"
+          routerLinkActive="is-active"
+        >
+          <mat-icon matListItemIcon>{{ link.icon }}</mat-icon>
+          <span matListItemTitle>{{ link.label | translate }}</span>
+        </a>
+      } @else {
+        <a mat-list-item disabled class="sidebar__link--disabled">
+          <mat-icon matListItemIcon>{{ link.icon }}</mat-icon>
+          <span matListItemTitle>{{ link.label | translate }}</span>
+          <span matListItemMeta class="sidebar__soon">{{ 'sidebar.soon' | translate }}</span>
+        </a>
+      }
+    }
+  </mat-nav-list>
+
+  <mat-divider />
+
+  <mat-nav-list>
+    <a mat-list-item disabled class="sidebar__link--disabled">
+      <mat-icon matListItemIcon>logout</mat-icon>
+      <span matListItemTitle>{{ 'sidebar.logout' | translate }}</span>
+    </a>
+  </mat-nav-list>
+</div>

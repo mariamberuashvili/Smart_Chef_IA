@@ -1,0 +1,96 @@
+@use '../../../styles/breakpoints';
+@use '../../shared/styles/page-header';
+
+:host {
+  display: block;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-space-10);
+}
+
+.contact__channels {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sc-space-4);
+
+  @include breakpoints.from(sm) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.contact__channel {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sc-space-1);
+}
+
+.contact__channel-icon {
+  color: var(--sc-color-ai);
+  font-size: 1.75rem;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-bottom: var(--sc-space-2);
+}
+
+.contact__form-card {
+  max-width: 40rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-space-4);
+}
+
+.contact__form-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--sc-space-4);
+
+  @include breakpoints.from(sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.contact__message-field {
+  width: 100%;
+}
+
+.contact__submit {
+  align-self: flex-start;
+}
+
+.contact__success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--sc-space-2);
+  padding: var(--sc-space-6) 0;
+
+  mat-icon {
+    color: var(--sc-color-success);
+    font-size: 2.5rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-bottom: var(--sc-space-2);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: var(--sc-font-size-h4);
+  }
+
+  p {
+    color: var(--mat-sys-on-surface-variant);
+    max-width: 26rem;
+    margin-bottom: var(--sc-space-2);
+  }
+}

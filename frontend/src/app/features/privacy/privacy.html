@@ -1,0 +1,25 @@
+<header class="page-header">
+  <app-chip color="primary">{{ 'privacy.eyebrow' | translate }}</app-chip>
+  <h1>{{ 'privacy.title' | translate }}</h1>
+  <p>{{ 'privacy.subtitle' | translate }}</p>
+  <p class="legal-updated">{{ 'privacy.lastUpdated' | translate }}</p>
+</header>
+
+<div class="page-container legal">
+  @for (section of sections; track section.key) {
+    <app-card class="legal__section" appearance="outlined">
+      <div class="legal__section-heading">
+        <mat-icon>{{ section.icon }}</mat-icon>
+        <h2>{{ 'privacy.sections.' + section.key + '.title' | translate }}</h2>
+      </div>
+      <p>{{ 'privacy.sections.' + section.key + '.body' | translate }}</p>
+      @if (section.items) {
+        <ul>
+          @for (item of section.items; track item) {
+            <li>{{ 'privacy.sections.' + section.key + '.items.' + item | translate }}</li>
+          }
+        </ul>
+      }
+    </app-card>
+  }
+</div>

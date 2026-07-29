@@ -1,0 +1,18 @@
+<header class="page-header">
+  <app-chip color="primary">{{ 'terms.eyebrow' | translate }}</app-chip>
+  <h1>{{ 'terms.title' | translate }}</h1>
+  <p>{{ 'terms.subtitle' | translate }}</p>
+  <p class="legal-updated">{{ 'terms.lastUpdated' | translate }}</p>
+</header>
+
+<div class="page-container legal">
+  @for (section of sections; track section.key) {
+    <app-card class="legal__section" appearance="outlined">
+      <div class="legal__section-heading">
+        <mat-icon>{{ section.icon }}</mat-icon>
+        <h2>{{ 'terms.sections.' + section.key + '.title' | translate }}</h2>
+      </div>
+      <p>{{ 'terms.sections.' + section.key + '.body' | translate }}</p>
+    </app-card>
+  }
+</div>

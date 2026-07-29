@@ -1,0 +1,26 @@
+:host {
+  display: inline-flex;
+}
+
+.app-fab--fixed {
+  position: fixed;
+  bottom: var(--sc-space-6);
+  right: var(--sc-space-6);
+  z-index: 8;
+}
+
+// `color` is a no-op on MatFabButton under M3 themes; override its public
+// component tokens directly instead (default is primary-container).
+.app-fab--color-tertiary {
+  --mat-fab-container-color: var(--mat-sys-tertiary-container);
+  --mat-fab-foreground-color: var(--mat-sys-on-tertiary-container);
+  --mat-fab-small-container-color: var(--mat-sys-tertiary-container);
+  --mat-fab-small-foreground-color: var(--mat-sys-on-tertiary-container);
+}
+
+.app-fab--color-warn {
+  --mat-fab-container-color: var(--mat-sys-error-container);
+  --mat-fab-foreground-color: var(--mat-sys-on-error-container);
+  --mat-fab-small-container-color: var(--mat-sys-error-container);
+  --mat-fab-small-foreground-color: var(--mat-sys-on-error-container);
+}

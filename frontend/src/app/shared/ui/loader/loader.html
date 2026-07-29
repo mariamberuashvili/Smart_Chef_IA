@@ -1,0 +1,10 @@
+<div
+  class="loader"
+  [class.loader--full-screen]="fullScreen()"
+  [class.loader--overlay]="overlay()"
+>
+  <app-spinner size="lg" />
+  @if (message()) {
+    <p class="loader__message">{{ message() }}</p>
+  }
+</div>

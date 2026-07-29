@@ -1,0 +1,53 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  width: 17.5rem;
+  height: 100%;
+
+  &__user {
+    display: flex;
+    align-items: center;
+    gap: var(--sc-space-3);
+    padding: var(--sc-space-4);
+  }
+
+  &__avatar mat-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 2.5rem;
+    color: var(--mat-sys-primary);
+  }
+
+  &__user-info {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__user-name {
+    font-weight: var(--sc-font-weight-semibold);
+  }
+
+  &__user-email {
+    font-size: var(--sc-font-size-caption);
+    color: var(--mat-sys-on-surface-variant);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__link--disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+
+  &__soon {
+    font-size: var(--sc-font-size-caption);
+    color: var(--mat-sys-on-surface-variant);
+  }
+}
+
+.is-active {
+  color: var(--mat-sys-primary);
+  background-color: var(--mat-sys-primary-container);
+}
