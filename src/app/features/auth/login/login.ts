@@ -36,6 +36,7 @@ export class Login {
   });
 
   protected readonly submitting = signal(false);
+  protected readonly googleSubmitting = signal(false);
   protected readonly formErrorKey = signal<string | null>(null);
 
   protected emailErrorKey(): string | null {
@@ -70,6 +71,23 @@ export class Login {
       this.formErrorKey.set(error instanceof AuthActionError ? error.messageKey : 'auth.errors.generic');
     } finally {
       this.submitting.set(false);
+    }
+  }
+
+  async onGoogleSignIn(): Promise<void> {
+    this.formErrorKey.set(null);
+    this.googleSubmitting.set(true);
+
+    try {
+      await this.auth.loginWithGoogle();
+      await this.router.navigateByUrl('/');
+    } catch (error) {
+      if (error instanceof AuthActionError && error.messageKey === 'auth.errors.popupClosed') {
+        return;
+      }
+      this.formErrorKey.set(error instanceof AuthActionError ? error.messageKey : 'auth.errors.generic');
+    } finally {
+      this.googleSubmitting.set(false);
     }
   }
 }

@@ -7,39 +7,19 @@ export const routes: Routes = [
     title: 'SmartChef AI',
   },
   {
+    path: 'chef-ai',
+    loadComponent: () => import('./features/chef-ai/chef-ai').then((m) => m.ChefAi),
+    title: 'Chef IA · SmartChef AI',
+  },
+  {
     path: 'recipes',
     loadComponent: () => import('./features/recipes/recipes').then((m) => m.Recipes),
     title: 'Recetas · SmartChef AI',
   },
   {
-    path: 'favorites',
-    loadComponent: () => import('./features/favorites/favorites').then((m) => m.Favorites),
-    title: 'Favoritos · SmartChef AI',
-  },
-  {
     path: 'about',
     loadComponent: () => import('./features/about/about').then((m) => m.About),
     title: 'Sobre nosotros · SmartChef AI',
-  },
-  {
-    path: 'contact',
-    loadComponent: () => import('./features/contact/contact').then((m) => m.Contact),
-    title: 'Contacto · SmartChef AI',
-  },
-  {
-    path: 'privacy',
-    loadComponent: () => import('./features/privacy/privacy').then((m) => m.Privacy),
-    title: 'Política de privacidad · SmartChef AI',
-  },
-  {
-    path: 'terms',
-    loadComponent: () => import('./features/terms/terms').then((m) => m.Terms),
-    title: 'Términos y condiciones · SmartChef AI',
-  },
-  {
-    path: 'help',
-    loadComponent: () => import('./features/help/help').then((m) => m.Help),
-    title: 'Centro de ayuda · SmartChef AI',
   },
   {
     path: 'login',

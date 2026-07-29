@@ -16,6 +16,8 @@
       <router-outlet />
     </main>
 
-    <app-footer />
+    @if (showFooter()) {
+      <app-footer />
+    }
   </mat-sidenav-content>
 </mat-sidenav-container>

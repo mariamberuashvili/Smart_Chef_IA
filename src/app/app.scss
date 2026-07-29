@@ -3,7 +3,13 @@
 }
 
 .app-shell {
-  min-height: 100dvh;
+  // Must be a definite height, not min-height: mat-sidenav-content relies on
+  // a resolvable `height: 100%` from its parent to become the actual
+  // scrolling box. Without it, this container just grows with its content,
+  // the document ends up scrolling instead, and the navbar's
+  // `position: sticky` (which sticks relative to the nearest ancestor with
+  // `overflow`, i.e. mat-sidenav-content) never sees any scroll movement.
+  height: 100dvh;
 
   &__mobile-nav {
     max-width: 90vw;
@@ -12,7 +18,7 @@
   &__content {
     display: flex;
     flex-direction: column;
-    min-height: 100dvh;
+    min-height: 100%;
   }
 
   &__main {

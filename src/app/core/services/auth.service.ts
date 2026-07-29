@@ -1,12 +1,14 @@
 import { Injectable, computed, signal } from '@angular/core';
 import {
   Auth,
+  GoogleAuthProvider,
   User,
   createUserWithEmailAndPassword,
   getAuth,
   onAuthStateChanged,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
+  signInWithPopup,
   signOut,
   updateProfile,
 } from 'firebase/auth';
@@ -24,7 +26,12 @@ const ERROR_KEYS: Record<string, string> = {
   'auth/weak-password': 'auth.errors.weakPassword',
   'auth/too-many-requests': 'auth.errors.tooManyRequests',
   'auth/network-request-failed': 'auth.errors.network',
+  'auth/popup-closed-by-user': 'auth.errors.popupClosed',
+  'auth/cancelled-popup-request': 'auth.errors.popupClosed',
+  'auth/popup-blocked': 'auth.errors.popupBlocked',
 };
+
+const googleProvider = new GoogleAuthProvider();
 
 export class AuthActionError extends Error {
   constructor(readonly messageKey: string) {
@@ -57,6 +64,10 @@ export class AuthService {
     );
     await updateProfile(credential.user, { displayName: name });
     this.user.set(credential.user);
+  }
+
+  async loginWithGoogle(): Promise<void> {
+    await this.run(() => signInWithPopup(this.auth, googleProvider));
   }
 
   async recoverPassword(email: string): Promise<void> {

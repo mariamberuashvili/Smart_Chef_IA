@@ -3,7 +3,15 @@
 }
 
 .app-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   gap: var(--sc-space-2);
+  // The host is `inline-flex` so external classes (e.g. `.auth-submit`,
+  // `width: 100%`) can size it; without `flex: 1` here, this inner
+  // native <button> stays at its content width and sits left-aligned
+  // inside that wider host instead of filling and centering in it.
+  flex: 1;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 
   &:not(:disabled):hover {

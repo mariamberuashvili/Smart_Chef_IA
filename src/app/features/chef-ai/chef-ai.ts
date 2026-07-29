@@ -2,9 +2,9 @@ import { Component } from '@angular/core';
 import { PlaceholderPage } from '../../shared/ui/placeholder-page/placeholder-page';
 
 @Component({
-  selector: 'app-favorites',
+  selector: 'app-chef-ai',
   imports: [PlaceholderPage],
-  templateUrl: './favorites.html',
-  styleUrl: './favorites.scss',
+  templateUrl: './chef-ai.html',
+  styleUrl: './chef-ai.scss',
 })
-export class Favorites {}
+export class ChefAi {}

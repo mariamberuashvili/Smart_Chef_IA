@@ -3,9 +3,7 @@
     "home": "Inicio",
     "chefAi": "Chef IA",
     "recipes": "Recetas",
-    "favorites": "Favoritos",
     "about": "Sobre SmartChef AI",
-    "contact": "Contacto",
     "toggleTheme": "Cambiar tema",
     "changeLanguage": "Cambiar idioma",
     "toggleMenu": "Abrir menú",
@@ -19,21 +17,7 @@
     }
   },
   "footer": {
-    "tagline": "Convierte los ingredientes que ya tienes en recetas deliciosas, generadas con inteligencia artificial.",
-    "product": {
-      "title": "Producto",
-      "recipes": "Recetas",
-      "chefAi": "Chef IA"
-    },
-    "company": {
-      "title": "Compañía",
-      "about": "Sobre SmartChef AI"
-    },
-    "legal": {
-      "title": "Legal",
-      "privacy": "Política de privacidad"
-    },
-    "rights": "Todos los derechos reservados."
+    "tagline": "Convierte los ingredientes que ya tienes en recetas deliciosas, generadas con inteligencia artificial."
   },
   "home": {
     "hero": {
@@ -160,13 +144,13 @@
       }
     }
   },
+  "chefAi": {
+    "title": "Chef IA",
+    "description": "Esta sección estará disponible muy pronto. Aquí podrás chatear con nuestro Chef IA y generar recetas a partir de tus ingredientes."
+  },
   "recipes": {
     "title": "Recetas",
     "description": "Esta sección estará disponible muy pronto. Aquí podrás explorar y generar recetas con IA."
-  },
-  "favorites": {
-    "title": "Favoritos",
-    "description": "Esta sección estará disponible muy pronto. Aquí podrás guardar tus recetas favoritas."
   },
   "about": {
     "title": "Sobre nosotros",
@@ -210,207 +194,14 @@
       "button": "Explorar recetas"
     }
   },
-  "contact": {
-    "title": "Contacto",
-    "eyebrow": "Hablemos",
-    "subtitle": "¿Tienes dudas, sugerencias o quieres reportar un problema? Estamos aquí para ayudarte.",
-    "channels": {
-      "email": {
-        "title": "Correo electrónico",
-        "value": "hola@smartchef.ai"
-      },
-      "hours": {
-        "title": "Horario de atención",
-        "value": "Lunes a viernes, 9:00 - 18:00"
-      },
-      "help": {
-        "title": "¿Buscas respuestas rápidas?",
-        "value": "Visita nuestro Centro de ayuda"
-      }
-    },
-    "form": {
-      "nameLabel": "Nombre",
-      "namePlaceholder": "Tu nombre",
-      "emailLabel": "Correo electrónico",
-      "emailPlaceholder": "tu@ejemplo.com",
-      "subjectLabel": "Asunto",
-      "subjectPlaceholder": "¿En qué podemos ayudarte?",
-      "messageLabel": "Mensaje",
-      "messagePlaceholder": "Cuéntanos con detalle qué necesitas...",
-      "submit": "Enviar mensaje",
-      "successTitle": "¡Mensaje enviado!",
-      "successMessage": "Gracias por escribirnos. Te responderemos lo antes posible.",
-      "sendAnother": "Enviar otro mensaje",
-      "errors": {
-        "nameRequired": "Introduce tu nombre.",
-        "emailRequired": "Introduce tu correo electrónico.",
-        "emailInvalid": "Introduce un correo electrónico válido.",
-        "subjectRequired": "Introduce un asunto.",
-        "messageRequired": "Escribe tu mensaje.",
-        "messageMinLength": "El mensaje debe tener al menos 10 caracteres."
-      }
-    }
-  },
   "notFound": {
     "title": "Página no encontrada",
     "description": "La página que buscas no existe o ha sido movida."
-  },
-  "privacy": {
-    "eyebrow": "Tu privacidad",
-    "title": "Política de Privacidad",
-    "subtitle": "En SmartChef AI nos tomamos en serio la privacidad de tus datos. Aquí explicamos qué información recopilamos, cómo la usamos y qué derechos tienes.",
-    "lastUpdated": "Última actualización: julio de 2026",
-    "sections": {
-      "intro": {
-        "title": "Introducción",
-        "body": "Esta Política de Privacidad describe cómo SmartChef AI recopila, utiliza y protege la información que nos proporcionas al usar la aplicación. Al utilizar SmartChef AI, aceptas las prácticas descritas en este documento."
-      },
-      "dataCollected": {
-        "title": "Qué datos recopilamos",
-        "body": "Recopilamos únicamente los datos necesarios para ofrecerte el servicio:",
-        "items": {
-          "account": "Datos de cuenta, como tu nombre y correo electrónico, si te registras.",
-          "usage": "Datos de uso, como los ingredientes que introduces y las recetas que generas o guardas.",
-          "device": "Datos técnicos básicos, como el tipo de dispositivo, idioma y preferencias de la aplicación."
-        }
-      },
-      "dataUse": {
-        "title": "Cómo usamos tus datos",
-        "body": "Usamos tus datos para generar recetas personalizadas, guardar tus favoritos, recordar tus preferencias de idioma y tema, y mejorar la calidad de nuestro servicio. Nunca vendemos tus datos personales."
-      },
-      "cookies": {
-        "title": "Cookies y almacenamiento local",
-        "body": "Utilizamos el almacenamiento local de tu navegador para recordar tu idioma, tema y sesión, con el objetivo de ofrecerte una experiencia más fluida. Puedes borrar estos datos en cualquier momento desde la configuración de tu navegador."
-      },
-      "sharing": {
-        "title": "Compartición de datos",
-        "body": "No compartimos tus datos personales con terceros con fines comerciales. Solo podríamos compartir información limitada con proveedores tecnológicos que nos ayudan a operar el servicio, siempre bajo acuerdos de confidencialidad."
-      },
-      "rights": {
-        "title": "Tus derechos",
-        "body": "Puedes ejercer los siguientes derechos sobre tus datos personales en cualquier momento:",
-        "items": {
-          "access": "Acceder a los datos que tenemos sobre ti.",
-          "rectify": "Solicitar la corrección de datos inexactos.",
-          "delete": "Solicitar la eliminación de tu cuenta y tus datos.",
-          "portability": "Solicitar una copia de tus datos en un formato portable.",
-          "object": "Oponerte al tratamiento de tus datos en determinadas circunstancias."
-        }
-      },
-      "security": {
-        "title": "Seguridad de los datos",
-        "body": "Aplicamos medidas técnicas y organizativas razonables para proteger tu información frente a accesos no autorizados, pérdida o alteración."
-      },
-      "changes": {
-        "title": "Cambios en esta política",
-        "body": "Podemos actualizar esta Política de Privacidad ocasionalmente. Te notificaremos los cambios importantes a través de la propia aplicación."
-      },
-      "contact": {
-        "title": "Contacto",
-        "body": "Si tienes preguntas sobre esta Política de Privacidad o sobre el tratamiento de tus datos, puedes escribirnos desde nuestra página de contacto."
-      }
-    }
-  },
-  "terms": {
-    "eyebrow": "Antes de empezar",
-    "title": "Términos y Condiciones",
-    "subtitle": "Estos términos regulan el uso de SmartChef AI. Al acceder o utilizar la aplicación, aceptas cumplirlos.",
-    "lastUpdated": "Última actualización: julio de 2026",
-    "sections": {
-      "acceptance": {
-        "title": "Aceptación de los términos",
-        "body": "Al utilizar SmartChef AI aceptas estos Términos y Condiciones en su totalidad. Si no estás de acuerdo con alguno de ellos, no debes utilizar la aplicación."
-      },
-      "useOfService": {
-        "title": "Uso del servicio",
-        "body": "SmartChef AI te permite generar recetas a partir de los ingredientes que introduces. Te comprometes a utilizar el servicio de forma responsable y a no emplearlo con fines ilícitos o fraudulentos."
-      },
-      "accounts": {
-        "title": "Cuentas de usuario",
-        "body": "Algunas funciones, como guardar recetas favoritas, requieren crear una cuenta. Eres responsable de mantener la confidencialidad de tus credenciales y de toda la actividad que ocurra en tu cuenta."
-      },
-      "aiContent": {
-        "title": "Contenido generado por IA",
-        "body": "Las recetas se generan mediante inteligencia artificial y pueden contener errores o imprecisiones. La información nutricional es orientativa y no sustituye el consejo de un profesional de la salud. Usa tu criterio, especialmente si tienes alergias o restricciones alimentarias."
-      },
-      "intellectualProperty": {
-        "title": "Propiedad intelectual",
-        "body": "El diseño, la marca y el software de SmartChef AI son propiedad de sus creadores. Puedes usar el contenido generado para tu uso personal, pero no puedes reproducir ni redistribuir la aplicación sin autorización."
-      },
-      "liability": {
-        "title": "Limitación de responsabilidad",
-        "body": "SmartChef AI se ofrece \"tal cual\". No garantizamos que el servicio esté libre de errores en todo momento y no nos hacemos responsables de los daños derivados del uso de las recetas o la información proporcionada."
-      },
-      "changesToService": {
-        "title": "Modificaciones del servicio",
-        "body": "Podemos modificar, suspender o interrumpir cualquier parte del servicio en cualquier momento, incluyendo la disponibilidad de determinadas funciones."
-      },
-      "governingLaw": {
-        "title": "Ley aplicable",
-        "body": "Estos Términos se rigen por la legislación aplicable en tu país de residencia, salvo que se indique lo contrario."
-      },
-      "contact": {
-        "title": "Contacto",
-        "body": "Si tienes dudas sobre estos Términos y Condiciones, puedes escribirnos desde nuestra página de contacto."
-      }
-    }
-  },
-  "help": {
-    "eyebrow": "¿En qué podemos ayudarte?",
-    "title": "Centro de Ayuda",
-    "subtitle": "Encuentra respuestas rápidas a las preguntas más frecuentes sobre SmartChef AI.",
-    "searchPlaceholder": "Busca en el centro de ayuda...",
-    "noResults": "No hemos encontrado resultados para tu búsqueda.",
-    "items": {
-      "q1": {
-        "question": "¿Cómo genero mi primera receta?",
-        "answer": "Ve a la sección Recetas, introduce los ingredientes que tienes disponibles y deja que la IA te proponga una receta personalizada."
-      },
-      "q2": {
-        "question": "¿Cómo guardo una receta en mis favoritos?",
-        "answer": "Pulsa el icono de corazón en cualquier receta para añadirla a tu lista de favoritos y encontrarla fácilmente más tarde."
-      },
-      "q3": {
-        "question": "¿Puedo cambiar el idioma de la aplicación?",
-        "answer": "Sí. Pulsa el icono de traducción en la barra de navegación y elige entre español, inglés o catalán."
-      },
-      "q4": {
-        "question": "¿Necesito una cuenta para usar SmartChef AI?",
-        "answer": "No es necesario para explorar recetas, pero necesitarás iniciar sesión para guardar favoritos y sincronizar tus datos."
-      },
-      "q5": {
-        "question": "He olvidado mi contraseña, ¿qué hago?",
-        "answer": "En la pantalla de inicio de sesión, pulsa \"¿Has olvidado tu contraseña?\" y sigue las instrucciones para restablecerla."
-      },
-      "q6": {
-        "question": "¿La información nutricional es exacta?",
-        "answer": "Es una estimación orientativa. Si tienes alergias o restricciones médicas, consulta siempre con un profesional."
-      },
-      "q7": {
-        "question": "¿Puedo instalar SmartChef AI como aplicación?",
-        "answer": "Sí, es una aplicación web progresiva: puedes instalarla desde tu navegador y usarla incluso sin conexión."
-      },
-      "q8": {
-        "question": "¿Cómo contacto con el equipo de soporte?",
-        "answer": "Puedes escribirnos en cualquier momento desde nuestra página de contacto."
-      }
-    },
-    "contactCta": {
-      "title": "¿No encuentras lo que buscas?",
-      "subtitle": "Nuestro equipo está encantado de ayudarte con cualquier otra duda.",
-      "button": "Contactar con soporte"
-    }
   },
   "placeholder": {
     "backHome": "Volver al inicio"
   },
   "sidebar": {
-    "guest": "Invitado",
-    "profile": "Mi perfil",
-    "myRecipes": "Mis recetas",
-    "favorites": "Favoritos",
-    "settings": "Ajustes",
-    "soon": "Próximamente",
     "logout": "Cerrar sesión"
   },
   "auth": {
@@ -425,6 +216,8 @@
       "rememberMe": "Recuérdame",
       "forgotPassword": "¿Has olvidado tu contraseña?",
       "submit": "Iniciar sesión",
+      "orContinueWith": "O continúa con",
+      "continueWithGoogle": "Continuar con Google",
       "noAccount": "¿No tienes una cuenta?",
       "createAccount": "Regístrate",
       "errors": {
@@ -447,6 +240,8 @@
       "confirmPasswordPlaceholder": "Repite tu contraseña",
       "termsLabel": "Acepto los términos y condiciones",
       "submit": "Crear cuenta",
+      "orContinueWith": "O continúa con",
+      "continueWithGoogle": "Continuar con Google",
       "haveAccount": "¿Ya tienes una cuenta?",
       "signIn": "Inicia sesión",
       "errors": {
@@ -483,6 +278,8 @@
       "weakPassword": "La contraseña es demasiado débil. Usa al menos 6 caracteres.",
       "tooManyRequests": "Demasiados intentos. Inténtalo de nuevo más tarde.",
       "network": "Error de conexión. Comprueba tu conexión a internet.",
+      "popupClosed": "Has cerrado la ventana de Google antes de completar el inicio de sesión.",
+      "popupBlocked": "El navegador ha bloqueado la ventana de Google. Permite las ventanas emergentes e inténtalo de nuevo.",
       "generic": "Ha ocurrido un error. Inténtalo de nuevo."
     }
   }
